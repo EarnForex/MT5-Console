@@ -2,7 +2,7 @@
 
 MT5 Console is a custom MT5 service coded by EarnForex.com. After it is installed, it runs constantly in your MetaTrader 5 and provides instant access to a command line interface to simplify common tasks.
 
-You can call up the console any time by pressing ``` (backtick). You can hide it the same way.
+You can call up the console any time by pressing *`* (backtick). You can hide it the same way.
 
 MT5 Console is a highly experimental tool and should be used with caution. Total data wipeout or wrong trade commands cannot be ruled out.
 
